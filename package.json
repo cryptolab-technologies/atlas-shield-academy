@@ -1,0 +1,1 @@
+{"description":"Atlas Shield Academy school website by Atlas Shield International","engines":{"node":">=18"},"license":"UNLICENSED","main":"server.js","name":"atlas-shield-academy","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
